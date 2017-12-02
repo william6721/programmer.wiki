@@ -1,0 +1,2 @@
+Welcome to the programmer wiki!
+Here is a page that I thought i'd dedicate to artificial intelligence and if any one can buy this domain they'd be doing well https://uniregistry.com/market/domain/unintelligent.com?landerid=www5a2293fdeaf719.65676400 also known as www.unintelligent.com I think it'd be a sik website to keep data hidden lol
